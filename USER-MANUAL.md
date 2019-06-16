@@ -6,6 +6,7 @@ Racing to the end of the universe is a touch screen game developed by Pedro Oste
 ### Minimum and recommended requirements:
 Racing to the end of the universe is programmed within the python language. Through python we have accessed the pygame module.
 Minimum requirements consist of having a python 3 interpreter and pygame installed (description within installation notes), this would be installed on a windows 7 ( or equivalent) operating system). 
+
 **Minimum requirements for windows 7:**
 - 1 Ghz or faster 32-bit (x86) or 64-bit (x64) processor
 - 1 GB RAM (32-bit) or 2 GB RAM (64-bit)
@@ -14,6 +15,7 @@ Minimum requirements consist of having a python 3 interpreter and pygame install
 - 800x600 display with a 60hz refresh rate
 
 However my recommended requirements are specifications that i have programmed the game to run on, knowing that it fully works. Realistically, this game will not need these requirements to run the game.
+
 **Recommended requirements:**
 - Windows 10 OS
 - 4th gen core I5 (4690) or equivalent within integrated graphics
