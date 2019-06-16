@@ -3,9 +3,9 @@ Racing to the end of the universe is a touch screen game developed by Pedro Oste
 
 ### installations notes:
 Upon downloading the files, you will receive a zipped folder. You will need to unzip the folder in order to access the contents within the folder.
-This can be done with different software such as 7zip or winRar, however windows has an inbuilt function in which you can unzip a zipped file. This is done by first right clicking on the file, clicking extract all (1) and choosing your destination (2) before clicking -- (3).
+This can be done with different software such as 7zip or winRar, however windows has an inbuilt function in which you can unzip a zipped file. This is done by first right clicking on the file, clicking extract all (1) and choosing your destination (2) before clicking extract (3).
 ![example image of unzipping for (1)](https://user-images.githubusercontent.com/36180116/59562900-f0fa0000-9075-11e9-9cdd-2d0d40605aab.png)
-![example image of unzipping for (2) (3)](https://user-images.githubusercontent.com/36180116/59562925-9a40f600-9076-11e9-9e2b-1693650473c2.png))
+![example image of unzipping for (2) (3)](https://user-images.githubusercontent.com/36180116/59562925-9a40f600-9076-11e9-9e2b-1693650473c2.png)
 The game can then be run by opening the _Racing to the end of the universe_ shortcut. This shortcut can be moved from the folder into your desired location.
 ### Minimum and recommended requirements:
 Racing to the end of the universe is programmed within the python language. Through python we have accessed the pygame module.
