@@ -29,12 +29,38 @@ However my recommended requirements are specifications that i have programmed th
 - On-board sound card
 
 ### Getting started:
+Upon launching the game you will be met with the main menu screen (1), here you will find 3 buttons that lead to different pages.
+- The _play_ button leads you to the game play screen, where you will be able to play the game.
+- The _instructions_ button leads you to the instructions menu (2), where you will be able to view a breif overview on how to play the game.
+- The _highscore_ buttons leads you to the highscore menu where you will be able to view the top 5 daily and overall highscores.
+
+Within the the game play (3) you will see two arrow buttons which you can use to control your car, as well as a pause button to pause the game. Un-pausing the game results in a 3 second countdown.
+Within the highscore menu (4) you will find a list of top highscores, this can be altered between daily and overall by clicking the button in the bottom right corner. 
+
+Once you have crashed, the game will end and you will be met with the option to save your highscore (5). This can be done by typing your name to save which will be displayed in the empty box. Inappropriate names will not be saved and the name will be cleared. Click the save button to save your score. To view your highscores navigate to the highscore menu.
 
 ### How to play:
-
+The aim of Racing to the end of the universe is to avoid all cars comming towards your own. you are located at the bottom of the screen while cars will come against you starting from the top of the screen. After each car passes you will receive a point, the difficulty increases of passing cars once your score builds. Crashing into an oncomming car or the edges of the road will result in the game being over, where you can then save your score.
+Your car is controlled by the two arrow buttons located at the bottom of the screen, use these to weave in and out between all of the cars.
 ### Highscores:
-
+(desc of highscore files)
 ### Support:
-
+(desc of main problems)
 ### Attachments:
+Racing to the end of the universe will contain multiple graphics, sounds and cutscenes throughout the game. These attachments can be found within the media folder. The following list contains all the extra attachments:
+- Background Highscore.png: Background graphic for the highscore menu.
+- Background Main.png: Background graphic for the main menu, this also includes the title at the top of the screen so that we don’t have to display text within the code.
+- Background Road.png: Background graphic for the road, this is moved down the screen in a loop creating the illusion of an endless road.
+- Highscores.txt: Text document containing the overall highscores of players. Data is separated by tabs and is in the following order; name, score, date. If this document is missing a new one will be created when the score is saved.
+- Name check.txt: Contains all inappropriate names that are checked against when saving within the game. The names are listed as lower case and are separated by tabs.
+- Todays Highscores.txt: Text document containing the daily highscores of players. Data is separated by tabs and is in the following order; name, score, date. If this document is missing a new one will be created when the score is saved.
+- Enemy 0 – 6.png: Graphics for the enemy car, all varying in size (size is not set in code), cars are different colours in order to determine between them.
+- Left.png: Graphic for the left arrow button in game.
+- Left highlight.png: Graphic for the left button when mouse is hovering over it within the game.
+- Right.png: Graphic for the right arrow button in game.
+- Right highlight.png: Graphic for the right button when mouse is hovering over it within the game.
+- Red car.png: Graphic for the main player car within the game; this graphic is displayed when the car is travelling straight.
+- Red car left.png: Graphic for the main player car within the game; this graphic is displayed when the car is travelling left.
+- Red car right.png: Graphic for the main player car within the game; this graphic is displayed when the car is travelling right.
+
 
