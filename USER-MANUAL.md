@@ -39,6 +39,8 @@ Within the highscore menu (4) you will find a list of top highscores, this can b
 
 Once you have crashed, the game will end and you will be met with the option to save your highscore (5). This can be done by typing your name to save which will be displayed in the empty box. Inappropriate names will not be saved and the name will be cleared. Click the save button to save your score. To view your highscores navigate to the highscore menu.
 
+To exit the game, click the red cross in the top right corner of the window.
+
 ### How to play:
 The aim of Racing to the end of the universe is to avoid all cars comming towards your own. you are located at the bottom of the screen while cars will come against you starting from the top of the screen. After each car passes you will receive a point, the difficulty increases of passing cars once your score builds. Crashing into an oncomming car or the edges of the road will result in the game being over, where you can then save your score.
 Your car is controlled by the two arrow buttons located at the bottom of the screen, use these to weave in and out between all of the cars.
@@ -47,7 +49,7 @@ The highscore system is based of two txt files located within the media folder. 
 
 To manually update the games scores, open the .txt file and updated information in the stated order, makes sure to create a new line once you have finished.
 ### Support:
-Here is a list of the most common errors when playing the game.
+While errors are uncommon, most can be solved by reinstalling the game. Here is a list of the most common errors when playing the game.
 - Error loading highscores/ highscore menu displaying information that is not relevant (extra information): 
 
 This error usually occurs when there is there is corrupted data within the files; _Todays highscores.txt_ or _Highscores.txt_. This could be as simple as an obscure character used when saving a highscore. To solve this error, delete the _.txt_ files and new ones will be created when the game is next launched. Please note that this will result in you loosing all of your highscores.
