@@ -31,7 +31,7 @@ However my recommended requirements are specifications that i have programmed th
 ### Getting started:
 Upon launching the game you will be met with the main menu screen (1), here you will find 3 buttons that lead to different pages.
 - The _play_ button leads you to the game play screen, where you will be able to play the game.
-- The _instructions_ button leads you to the instructions menu (2), where you will be able to view a breif overview on how to play the game.
+- The _instructions_ button leads you to the instructions menu (2), where you will be able to view a brief overview on how to play the game.
 - The _highscore_ buttons leads you to the highscore menu where you will be able to view the top 5 daily and overall highscores.
 
 Within the the game play (3) you will see two arrow buttons which you can use to control your car, as well as a pause button to pause the game. Un-pausing the game results in a 3 second countdown.
@@ -42,7 +42,7 @@ Once you have crashed, the game will end and you will be met with the option to 
 To exit the game, click the red cross in the top right corner of the window.
 
 ### How to play:
-The aim of Racing to the end of the universe is to avoid all cars comming towards your own. you are located at the bottom of the screen while cars will come against you starting from the top of the screen. After each car passes you will receive a point, the difficulty increases of passing cars once your score builds. Crashing into an oncomming car or the edges of the road will result in the game being over, where you can then save your score.
+The aim of Racing to the end of the universe is to avoid all cars coming towards your own. you are located at the bottom of the screen while cars will come against you starting from the top of the screen. After each car passes you will receive a point, the difficulty increases of passing cars once your score builds. Crashing into an oncoming car or the edges of the road will result in the game being over, where you can then save your score.
 Your car is controlled by the two arrow buttons located at the bottom of the screen, use these to weave in and out between all of the cars.
 ### Highscores:
 The highscore system is based of two txt files located within the media folder. If these files are missing then new files will be created when saving or reading the highscores. Both files are structured in the following order; name,score,date with tabs separating each piece of information. A new line indicates a new score that is saved
