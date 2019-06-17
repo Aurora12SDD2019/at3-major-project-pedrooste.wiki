@@ -56,7 +56,7 @@ This error usually occurs when there is there is corrupted data within the files
 
 - Game failure to launch, _"images could not be found"_ displayed within the python shell: 
 
-This error occurs when the programme can not found the graphics used to run the game, this can be easily fixed by reinstalling the game
+This error code has been implemented into the software to quickly find simple solutions. This error occurs when the programme can not find the graphics used to run the game, this can be easily fixed by reinstalling the game
 
 ### Attachments:
 Racing to the end of the universe will contain multiple graphics, sounds and cutscenes throughout the game. These attachments can be found within the media folder. The following list contains all the extra attachments:
