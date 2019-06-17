@@ -43,9 +43,17 @@ Once you have crashed, the game will end and you will be met with the option to 
 The aim of Racing to the end of the universe is to avoid all cars comming towards your own. you are located at the bottom of the screen while cars will come against you starting from the top of the screen. After each car passes you will receive a point, the difficulty increases of passing cars once your score builds. Crashing into an oncomming car or the edges of the road will result in the game being over, where you can then save your score.
 Your car is controlled by the two arrow buttons located at the bottom of the screen, use these to weave in and out between all of the cars.
 ### Highscores:
-(desc of highscore files)
+The highscore system is based of two txt files located within the media folder. If these files are missing then new files will be created when saving or reading the highscores. Both files are structured in the following order; name,score,date with tabs separating each piece of information. A new line indicates a new score that is saved
+
+To manually update the games scores, open the .txt file and updated information in the stated order, makes sure to create a new line once you have finished.
 ### Support:
-(desc of main problems)
+Here is a list of the most common errors when playing the game.
+- Error loading highscores/ highscore menu displaying information that is not relevant (extra information):
+This error usually occurs when there is there is corrupted data within the files; _Todays highscores.txt_ or _Highscores.txt_. This could be as simple as an obscure character used when saving a highscore. To solve this error, delete the _.txt_ files and new ones will be created when the game is next launched. Please note that this will result in you loosing all of your highscores.
+
+- Game failure to launch, _"images could not be found"_ displayed within the python shell:
+This error occurs when the programme can not found the graphics used to run the game, this can be easily fixed by reinstalling the game
+
 ### Attachments:
 Racing to the end of the universe will contain multiple graphics, sounds and cutscenes throughout the game. These attachments can be found within the media folder. The following list contains all the extra attachments:
 - Background Highscore.png: Background graphic for the highscore menu.
