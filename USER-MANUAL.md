@@ -82,10 +82,12 @@ Racing to the end of the universe will contain multiple graphics, sounds and cut
 ### Python modules (files):
 
 There are three modues that have different purposes within the entire code. Each module contains a variety of functions and classes that are defined within the code. Here is a brief description of each muddle and a list of functions/classes:
+
 **racingToTheEndOfTheUniverse.py:**
 
 This is the main module that controls all of the processes. Here you will mainly find the code that controls which screen to display as well as the main game loop that then references to other classes as well as initial start-up procedures such as loading images.
 - Game (class) 
+
 **Mods.py:**
 
 Within this module you will find majority of the classes/ functions that are referred to from the main module. Global variables are not passed from the main module, so they need to be passed when creating an object within a class.
@@ -95,6 +97,7 @@ Within this module you will find majority of the classes/ functions that are ref
 - rTxt (function)
 - Ecar (class)
 - checkScore (function)
+
 **Highscores.py:**
 
 Within this module you will find the class that is referred to when dealing with high scores. This includes methods such as rendering, sorting and appending high scores.
