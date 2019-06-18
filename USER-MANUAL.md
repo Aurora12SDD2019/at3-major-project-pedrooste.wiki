@@ -1,7 +1,7 @@
 ## Welcome to Racing to the end of the universe's user manual!
 Racing to the end of the universe is a touch screen game developed by Pedro Oste for Dr Goldrick, owner of the restaurant 'end of the universe'. This game consists of a player racing down the road where he will have to avoid oncoming obstacles, ie cars, getting harder as the player progresses. A score is kept and updates as each car is passed, adding this score to the leader board when the player finally crashes.
 
-### installations notes:
+### Installations notes:
 Upon downloading the files, you will receive a zipped folder. You will need to unzip the folder in order to access the contents within the folder.
 This can be done with different software such as 7zip or winRar, however windows has an inbuilt function in which you can unzip a zipped file. This is done by first right clicking on the file, clicking extract all (1) and choosing your destination (2) before clicking extract (3).
 ![example image of unzipping for (1)](https://user-images.githubusercontent.com/36180116/59562900-f0fa0000-9075-11e9-9cdd-2d0d40605aab.png)
