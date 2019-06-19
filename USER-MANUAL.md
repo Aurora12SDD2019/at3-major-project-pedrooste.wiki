@@ -46,6 +46,19 @@ Once you have crashed, the game will end and you will be met with the option to 
 
 To exit the game, click the red cross in the top right corner of the window.
 
+(1)
+![main menu](https://user-images.githubusercontent.com/36180116/59737496-3f3f1700-92a1-11e9-8800-996c7111b047.png)
+(2)
+![instruction](https://user-images.githubusercontent.com/36180116/59737705-f9368300-92a1-11e9-84d8-34298daa34fc.png)
+(3)
+![play screen](https://user-images.githubusercontent.com/36180116/59737719-081d3580-92a2-11e9-804a-bceb0956051c.png)
+(4)
+![pause menu](https://user-images.githubusercontent.com/36180116/59737777-40bd0f00-92a2-11e9-8846-4e310eefa4d7.png)
+(5)
+![highscore screen](https://user-images.githubusercontent.com/36180116/59737803-516d8500-92a2-11e9-96f4-47e37ec740fd.png)
+(6)
+![crashscreen](https://user-images.githubusercontent.com/36180116/59737813-5af6ed00-92a2-11e9-80c9-06816ff73fe9.png)
+
 ### How to play:
 The aim of Racing to the end of the universe is to avoid all cars coming towards your own. you are located at the bottom of the screen while cars will come against you starting from the top of the screen. As each car passes you will receive a point, the difficulty increases of passing cars once your score builds. Crashing into an oncoming car or the edges of the road will result in the game being over, where you can then save your score.
 Your car is controlled by the two arrow buttons located at the bottom of the screen, use these to weave in and out between the cars.
