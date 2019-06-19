@@ -21,7 +21,7 @@ Minimum requirements consist of having a python 3 interpreter and pygame install
 - 1 GB RAM (32-bit) or 2 GB RAM (64-bit)
 - 16 GB available hard disk space (32-bit) or 20 GB (64-bit)
 - DirectX 9 graphics device with WDDM 1.0 or higher driver
-- 800x600 display with a 60hz refresh rate
+- 800x600 touchscreen display with a 60hz refresh rate
 
 However my recommended requirements are specifications that i have programmed the game to run on, knowing that it works. Realistically, this game will not need these requirements to run the game.
 
@@ -30,7 +30,7 @@ However my recommended requirements are specifications that i have programmed th
 - 4th gen core I5 (4690) or equivalent with integrated graphics
 - 4 GB RAM
 - 20 GB of available hard disk space
-- 800x600 display with a 60hz refresh rate
+- 800x600 touchscreen display with a 60hz refresh rate
 - On-board sound card
 
 ### Getting started:
