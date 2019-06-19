@@ -39,7 +39,7 @@ Upon launching the game you will be met with the main menu screen (1), here you 
 - The _instructions_ button leads you to the instructions menu (2), where you will be able to view a brief overview on how to play the game.
 - The _highscore_ buttons leads you to the highscore menu where you will be able to view the top 5 daily and overall highscores.
 
-Within the game play (3) you will see two arrow buttons which you can use to control your car, as well as a pause button to pause the game. Un-pausing the game results in a 3 second countdown.
+Within the game play (3) you will see two arrow buttons which you can use to control your car, as well as a pause button to pause the game. Within the pause menu you will see two buttons; menu takes you back to the main menu, restarting you game and the play button un-pauses the game. Un-pausing the game results in a 3 second countdown.
 Within the highscore menu (4) you will find a list of top highscores, this can be altered between daily and overall by clicking the button in the bottom right corner. 
 
 Once you have crashed, the game will end and you will be met with the option to save your highscore (5). This can be done by typing your name to save which will be displayed in the empty box. Inappropriate names will not be saved and the name will be cleared. Click the save button to save your score. To view your highscores navigate to the highscore menu.
